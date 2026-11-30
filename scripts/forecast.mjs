@@ -12,6 +12,7 @@
 // threshold needs no conversion from temperature and humidity. Same provider
 // as the ERA5 climatology, same CC BY 4.0 credit already in the footer.
 
+import { get } from "./lib/get.mjs";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 
 const API = "https://api.open-meteo.com/v1/forecast";
@@ -39,18 +40,6 @@ const places = existsSync("data/places.json")
   ? JSON.parse(readFileSync("data/places.json", "utf8")) : {};
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
-// The workflow shares its IP with everyone else's Actions runners, and on
-// 14 November every call came back 429. Back off and try again before giving
-// up on a point.
-async function get(url) {
-  for (let attempt = 0; attempt < 4; attempt++) {
-    const res = await fetch(url);
-    if (res.ok) return res;
-    if (res.status !== 429) throw new Error(`${res.status} ${res.statusText}`);
-    await sleep(15000 * (attempt + 1));
-  }
-  throw new Error("429 Too Many Requests, after 4 tries");
-}
 
 async function forecast(lat, lon) {
   const q = new URLSearchParams({
@@ -130,7 +119,7 @@ const out = { generatedAt: new Date().toISOString(), horizonDays: HORIZON, thres
               models: Object.fromEntries(Object.entries(MODELS).map(([k, m]) => [k, { name: m.name, who: m.who }])),
               days: null, hills: {}, places: {} };
 
-for (const [slug, r] of Object.entries(resorts)) {
+async function loadHill(slug, r) {
   try {
     const h = await forecast(r.lat, r.lon);
     out.days ??= [...new Set(h.time.map(t => t.slice(0, 10)))];
@@ -143,6 +132,12 @@ for (const [slug, r] of Object.entries(resorts)) {
     process.stderr.write(`${slug.padEnd(19)} ! ${e.message}\n`);
   }
   await sleep(600);
+}
+for (const [slug, r] of Object.entries(resorts)) await loadHill(slug, r);
+// A failure is usually the start of a run, before the runner's network
+// settles, so the hills that failed get one more try once the rest are in.
+for (const [slug, r] of Object.entries(resorts)) {
+  if (out.hills[slug].min === null) await loadHill(slug, r);
 }
 
 for (const [id, p] of Object.entries(places)) {
