@@ -71,14 +71,6 @@
       "hi": "2026-11-28"
     }
   },
-  "hyland-hills": {
-    "date": "2026-12-01",
-    "label": "model",
-    "range": {
-      "lo": "2026-12-01",
-      "hi": "2026-12-04"
-    }
-  },
   "mount-kato": {
     "date": "2026-12-01",
     "label": "climate",
@@ -123,6 +115,14 @@
     "range": {
       "lo": "2026-12-01",
       "hi": "2026-12-12"
+    }
+  },
+  "hyland-hills": {
+    "date": "2026-12-03",
+    "label": "target",
+    "range": {
+      "lo": "2026-12-03",
+      "hi": "2026-12-03"
     }
   },
   "giants-ridge": {
