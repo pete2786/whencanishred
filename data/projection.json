@@ -71,56 +71,6 @@
       "hi": "2026-11-28"
     }
   },
-  "mount-kato": {
-    "date": "2026-12-02",
-    "label": "weather",
-    "usual": "2026-12-01",
-    "need": 120,
-    "range": {
-      "lo": "2026-12-02",
-      "hi": "2026-12-13"
-    }
-  },
-  "buena-vista": {
-    "date": "2026-12-02",
-    "label": "weather",
-    "usual": "2026-11-21",
-    "need": 120,
-    "range": {
-      "lo": "2026-12-02",
-      "hi": "2026-12-13"
-    }
-  },
-  "detroit-mountain": {
-    "date": "2026-12-02",
-    "label": "weather",
-    "usual": "2026-11-23",
-    "need": 120,
-    "range": {
-      "lo": "2026-12-02",
-      "hi": "2026-12-13"
-    }
-  },
-  "mount-ski-gull": {
-    "date": "2026-12-02",
-    "label": "weather",
-    "usual": "2026-11-25",
-    "need": 120,
-    "range": {
-      "lo": "2026-12-02",
-      "hi": "2026-12-13"
-    }
-  },
-  "steeplechase": {
-    "date": "2026-12-02",
-    "label": "weather",
-    "usual": "2026-12-01",
-    "need": 120,
-    "range": {
-      "lo": "2026-12-02",
-      "hi": "2026-12-13"
-    }
-  },
   "hyland-hills": {
     "date": "2026-12-03",
     "label": "target",
@@ -137,6 +87,56 @@
       "hi": "2026-12-04"
     }
   },
+  "mount-kato": {
+    "date": "2026-12-04",
+    "label": "weather",
+    "usual": "2026-12-01",
+    "need": 120,
+    "range": {
+      "lo": "2026-12-04",
+      "hi": "2026-12-15"
+    }
+  },
+  "buena-vista": {
+    "date": "2026-12-04",
+    "label": "weather",
+    "usual": "2026-11-21",
+    "need": 120,
+    "range": {
+      "lo": "2026-12-04",
+      "hi": "2026-12-15"
+    }
+  },
+  "detroit-mountain": {
+    "date": "2026-12-04",
+    "label": "weather",
+    "usual": "2026-11-23",
+    "need": 120,
+    "range": {
+      "lo": "2026-12-04",
+      "hi": "2026-12-15"
+    }
+  },
+  "mount-ski-gull": {
+    "date": "2026-12-04",
+    "label": "weather",
+    "usual": "2026-11-25",
+    "need": 120,
+    "range": {
+      "lo": "2026-12-04",
+      "hi": "2026-12-15"
+    }
+  },
+  "steeplechase": {
+    "date": "2026-12-04",
+    "label": "weather",
+    "usual": "2026-12-01",
+    "need": 120,
+    "range": {
+      "lo": "2026-12-04",
+      "hi": "2026-12-15"
+    }
+  },
   "chester-bowl": {
     "date": "2026-12-12",
     "label": "target",
@@ -146,22 +146,22 @@
     }
   },
   "elm-creek": {
-    "date": "2026-12-27",
+    "date": "2026-12-31",
     "label": "weather",
     "usual": "2026-12-16",
     "need": 275,
     "range": {
-      "lo": "2026-12-24",
-      "hi": "2027-01-01"
+      "lo": "2026-12-27",
+      "hi": "2027-01-02"
     }
   },
   "coffee-mill": {
-    "date": "2026-12-27",
+    "date": "2027-01-01",
     "label": "weather",
     "usual": "2026-12-13",
     "need": 251,
     "range": {
-      "lo": "2026-12-25",
+      "lo": "2026-12-28",
       "hi": "2027-01-14"
     }
   }
