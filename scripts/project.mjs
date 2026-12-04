@@ -186,9 +186,11 @@ for (const slug of Object.keys(resorts)) {
 //
 // The hours come from three places in turn: what has happened this season
 // (data/this-season.json), the forecast (data/forecast.json), and past its
-// horizon each hill's normal for that day (data/coldhours.json). The American
-// and European models set the range: the wetter one its early end, the drier
-// one its late end, and their average the projection.
+// horizon each hill's normal for that day (data/coldhours.json). Within the
+// forecast, each of the European ensemble's 51 members is played forward on
+// its own; the middle of their ready days is the projection and the 10th to
+// 90th percentile the range. A hill without the ensemble falls back to the
+// average of the main American and European runs.
 const coldHist = existsSync("data/coldhours.json") ? read("data/coldhours.json").hills : {};
 const now = existsSync("data/this-season.json") ? read("data/this-season.json") : null;
 const fc = existsSync("data/forecast.json") ? read("data/forecast.json") : null;
@@ -238,9 +240,24 @@ const normalOn = (slug, d) => {
 
 // Hours under the line on one date this season: what happened, then the
 // forecast, then the normal. which picks how the two models combine.
+// Ensemble members, decoded once per hill: one array of daily hours each.
+const ensCache = new Map();
+const members = slug => {
+  if (!ensCache.has(slug)) {
+    const lines = fc?.hills?.[slug]?.ensemble?.dailyHours ?? [];
+    ensCache.set(slug, lines.map(l => l.split(",").map(x => (x === "" ? null : +x))));
+  }
+  return ensCache.get(slug);
+};
+
 function hoursOn(slug, iso, which) {
   if (iso < asOf) return now.hills?.[slug]?.daily?.[iso] ?? 0;
   const i = fc?.days?.indexOf(iso) ?? -1;
+  // A number picks one ensemble member; past its horizon, the normal.
+  if (typeof which === "number") {
+    const v = i < 0 ? null : members(slug)[which]?.[i];
+    return v === null || v === undefined ? normalOn(slug, dayOf(SEASON, iso)) : v;
+  }
   const m = fc?.hills?.[slug]?.models;
   const xs = i < 0 || !m ? [] : ["gfs", "ecmwf"].map(k => m[k]?.dailyHours?.[i]).filter(x => x !== null && x !== undefined);
   if (!xs.length) return normalOn(slug, dayOf(SEASON, iso));
@@ -269,7 +286,20 @@ if (live) {
   for (const slug of Object.keys(out)) {
     if (EXTERNAL.has(out[slug].label) || out[slug].label === "open") continue;
     const row = rows.find(r => r[0] === slug);
-    const mid = ready(slug, "mid"), wet = ready(slug, "wet"), dry = ready(slug, "dry");
+    // With the ensemble, every member gives its own ready day: the middle one
+    // is the projection and the 10th and 90th percentile days the range. A
+    // member that never gets there by the end of January sorts last. Without
+    // it, the average of the two main runs, bracketed by the wetter and drier.
+    let mid, wet, dry;
+    const n = members(slug).length;
+    if (n) {
+      const never = addDays(asOf, 99);
+      const days = members(slug).map((_, m) => ready(slug, m) ?? never).sort();
+      const pick = q => days[Math.min(n - 1, Math.floor(q * n))];
+      [mid, wet, dry] = [pick(0.5), pick(0.1), pick(0.9)].map(d => (d === never ? null : d));
+    } else {
+      mid = ready(slug, "mid"); wet = ready(slug, "wet"); dry = ready(slug, "dry");
+    }
     if (!mid) { row.push("weather: need not reached by January"); continue; }
     const need = Math.round(needOf(slug));
     if (mid > out[slug].date) {

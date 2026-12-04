@@ -118,9 +118,14 @@ nine tenths of the fewest it has ever opened on; a hill with no record needs
 nine tenths of the median of everyone else's fewest. When that day lands after
 the usual date, the projection moves and is labelled `weather`.
 
-The hours come from what has happened this season, then the forecast (the
-average of the American and European models), then past the forecast each
-hill's normal for that day. Tested on the 60 openings on record, each predicted
+The hours come from what has happened this season, then the forecast, then
+past the forecast each hill's normal for that day. Within the forecast,
+`forecast.mjs` pulls the European ensemble (51 runs of the same model) and
+`project.mjs` plays each run forward to its own ready day; the middle day is the
+projection and the 10th to 90th percentile the range. A single run can be its
+family's outlier: on 3 December the main European run gave Wild Mountain 22 hours
+under 28° for 13-17 December and the middle of the ensemble gave 100. Without the
+ensemble a hill falls back to the average of the main American and European runs. Tested on the 60 openings on record, each predicted
 from the other seasons only, the median date alone misses by 7.0 days on
 average and the median held back by banked hours by about 6, whichever window
 length and share is used. For a hill with no record of its own, 11.9 days
@@ -132,9 +137,9 @@ separate. A 14-day window forgot snow still on the hill and held Hyland Hills to
 16 December while it posted that it was getting close; Lutsen opened on 90% of
 its fewest.
 
-Each hill also gets a range. Its early end is the later of the day the wetter
-model banks the hours and the hill's earliest opening on record; its late end
-is the later of the day the drier model does and its latest opening on record.
+Each hill also gets a range. Its early end is the later of the ensemble's 10th
+percentile ready day and the hill's earliest opening on record; its late end is
+the later of the 90th percentile day and its latest opening on record.
 A hill with no record has no latest opening, so its late end runs 11 days, the
 backtest's average miss, past the projection. Each homepage card shows its
 hill's range.

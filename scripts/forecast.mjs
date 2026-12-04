@@ -115,6 +115,45 @@ function summarise(h) {
   };
 }
 
+// The European ensemble: the same model run 51 times from slightly different
+// starts. One run of a model can be the warm or cold outlier of its own
+// family; on 3 December the deterministic European run gave Wild Mountain 22
+// hours under the line for 13-17 December while the middle of its ensemble
+// gave 100. project.mjs plays each member forward and takes the middle and
+// the spread of the dates they give, so one odd run cannot move a projection.
+//
+// The ensemble serves no wet bulb, so it is worked out from temperature and
+// humidity with Stull (2011), as forecast-free code elsewhere in the repo does.
+const ENSEMBLE_API = "https://ensemble-api.open-meteo.com/v1/ensemble";
+const wbF = (tF, rh) => {
+  const T = (tF - 32) * 5 / 9;
+  const w = T * Math.atan(0.151977 * Math.sqrt(rh + 8.313659)) + Math.atan(T + rh)
+    - Math.atan(rh - 1.676331) + 0.00391838 * Math.pow(rh, 1.5) * Math.atan(0.023101 * rh) - 4.686035;
+  return w * 9 / 5 + 32;
+};
+async function ensemble(lat, lon, days) {
+  const q = new URLSearchParams({
+    latitude: String(lat), longitude: String(lon),
+    hourly: "temperature_2m,relative_humidity_2m", temperature_unit: "fahrenheit",
+    forecast_days: String(HORIZON), timezone: "America/Chicago", models: "ecmwf_ifs025",
+  });
+  const h = (await (await get(`${ENSEMBLE_API}?${q}`)).json()).hourly;
+  const temps = Object.keys(h).filter(k => k.startsWith("temperature_2m"));
+  // Hours under the line per member per day, null where the member has no data.
+  return temps.map(tk => {
+    const rk = tk.replace("temperature_2m", "relative_humidity_2m");
+    const byDay = Object.fromEntries(days.map(d => [d, null]));
+    h.time.forEach((t, i) => {
+      const d = t.slice(0, 10), T = h[tk][i], R = h[rk]?.[i];
+      if (!(d in byDay) || T == null || R == null) return;
+      byDay[d] = (byDay[d] ?? 0) + (wbF(T, R) < THRESHOLD ? 1 : 0);
+    });
+    // One line per member, "0,0,6,18,...", empty where it has no data. As
+    // arrays the pretty-printed file ran to 384KB, one number per line.
+    return days.map(d => byDay[d] ?? "").join(",");
+  });
+}
+
 const out = { generatedAt: new Date().toISOString(), horizonDays: HORIZON, threshold: THRESHOLD,
               models: Object.fromEntries(Object.entries(MODELS).map(([k, m]) => [k, { name: m.name, who: m.who }])),
               days: null, hills: {}, places: {} };
@@ -124,6 +163,12 @@ async function loadHill(slug, r) {
     const h = await forecast(r.lat, r.lon);
     out.days ??= [...new Set(h.time.map(t => t.slice(0, 10)))];
     out.hills[slug] = summarise(h);
+    // The ensemble is extra. Failing it leaves the hill on the two main runs.
+    try {
+      out.hills[slug].ensemble = { model: "ecmwf_ifs025", dailyHours: await ensemble(r.lat, r.lon, out.days) };
+    } catch (e) {
+      process.stderr.write(`${slug.padEnd(19)} ! ensemble: ${e.message}\n`);
+    }
     process.stderr.write(`${slug.padEnd(19)} min ${out.hills[slug].min.toFixed(1)}F  ${out.hills[slug].hoursUnder}h under ${THRESHOLD}\n`);
   } catch (e) {
     // A hill that fails is recorded as unknown rather than as zero hours,
