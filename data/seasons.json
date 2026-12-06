@@ -611,12 +611,12 @@
         "date": "2026-12-03",
         "precision": "exact",
         "corroboration": "single",
-        "note": "Hyland Hills page, seen 6 December 2026, lists hours and rates from opening: \"December 3 & 4: 3-9 PM ... December 5 & 6: 9 AM-6 PM\". Matches the 3 December it had posted.",
+        "note": "Hyland Hills page, seen 6 December 2026, lists hours and rates from opening: \"December 3 & 4: 3-9 PM ... December 5 & 6: 9 AM-6 PM\". Matches the 3 December it had posted. David confirmed on 6 December 2026 that Hyland is open; he has skied it.",
         "sources": [
           {
             "kind": "local",
             "url": "https://www.threeriversparks.org/location/hyland-hills-ski-area",
-            "evidence": "Hyland Hills page, seen 6 December 2026, lists hours and rates from opening: \"December 3 & 4: 3-9 PM ... December 5 & 6: 9 AM-6 PM\". Matches the 3 December it had posted."
+            "evidence": "Hyland Hills page, seen 6 December 2026, lists hours and rates from opening: \"December 3 & 4: 3-9 PM ... December 5 & 6: 9 AM-6 PM\". Matches the 3 December it had posted. David confirmed on 6 December 2026 that Hyland is open; he has skied it."
           }
         ]
       },
@@ -1501,12 +1501,12 @@
         "date": "2026-11-28",
         "precision": "exact",
         "corroboration": "single",
-        "note": "From the posted opening day, not a same-day post. Lutsen homepage, seen the morning of 28 November 2026: \"Lutsen Mountains opens for the season on November 28th, and opening weekend runs through November 29th.\" Its Instagram had only the opening-day announcement by then (David, 28 November). Correct this if it slipped.",
+        "note": "From the posted opening day, not a same-day post. Lutsen homepage, seen the morning of 28 November 2026: \"Lutsen Mountains opens for the season on November 28th, and opening weekend runs through November 29th.\" Its Instagram had only the opening-day announcement by then (David, 28 November). Correct this if it slipped. David confirmed on 6 December 2026 that Lutsen opened.",
         "sources": [
           {
             "kind": "local",
             "url": "https://www.lutsen.com/",
-            "evidence": "From the posted opening day, not a same-day post. Lutsen homepage, seen the morning of 28 November 2026: \"Lutsen Mountains opens for the season on November 28th, and opening weekend runs through November 29th.\" Its Instagram had only the opening-day announcement by then (David, 28 November). Correct this if it slipped."
+            "evidence": "From the posted opening day, not a same-day post. Lutsen homepage, seen the morning of 28 November 2026: \"Lutsen Mountains opens for the season on November 28th, and opening weekend runs through November 29th.\" Its Instagram had only the opening-day announcement by then (David, 28 November). Correct this if it slipped. David confirmed on 6 December 2026 that Lutsen opened."
           }
         ]
       },
@@ -1662,10 +1662,17 @@
     },
     "2026-27": {
       "firstLift": {
-        "date": null,
-        "precision": null,
-        "corroboration": "unknown",
-        "sources": []
+        "date": "2026-12-04",
+        "precision": "exact",
+        "corroboration": "single",
+        "note": "David confirmed on 6 December 2026 that Giants Ridge has opened. The day is its posted planned opening, 4 December (Instagram, seen 20 November), not a same-day post. Correct this if it opened on another day.",
+        "sources": [
+          {
+            "kind": "local",
+            "url": "https://www.instagram.com/giantsridge/",
+            "evidence": "David confirmed on 6 December 2026 that Giants Ridge has opened. The day is its posted planned opening, 4 December (Instagram, seen 20 November), not a same-day post. Correct this if it opened on another day."
+          }
+        ]
       },
       "fullOps": {
         "date": null,

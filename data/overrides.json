@@ -245,7 +245,7 @@
       "firstLift": {
         "date": "2026-12-03",
         "url": "https://www.threeriversparks.org/location/hyland-hills-ski-area",
-        "note": "Hyland Hills page, seen 6 December 2026, lists hours and rates from opening: \"December 3 & 4: 3-9 PM ... December 5 & 6: 9 AM-6 PM\". Matches the 3 December it had posted."
+        "note": "Hyland Hills page, seen 6 December 2026, lists hours and rates from opening: \"December 3 & 4: 3-9 PM ... December 5 & 6: 9 AM-6 PM\". Matches the 3 December it had posted. David confirmed on 6 December 2026 that Hyland is open; he has skied it."
       }
     }
   },
@@ -462,7 +462,7 @@
       "firstLift": {
         "date": "2026-11-28",
         "url": "https://www.lutsen.com/",
-        "note": "From the posted opening day, not a same-day post. Lutsen homepage, seen the morning of 28 November 2026: \"Lutsen Mountains opens for the season on November 28th, and opening weekend runs through November 29th.\" Its Instagram had only the opening-day announcement by then (David, 28 November). Correct this if it slipped."
+        "note": "From the posted opening day, not a same-day post. Lutsen homepage, seen the morning of 28 November 2026: \"Lutsen Mountains opens for the season on November 28th, and opening weekend runs through November 29th.\" Its Instagram had only the opening-day announcement by then (David, 28 November). Correct this if it slipped. David confirmed on 6 December 2026 that Lutsen opened."
       }
     }
   },
@@ -500,6 +500,13 @@
         "date": "2025-11-29",
         "url": "https://www.facebook.com/GiantsRidge/posts/pfbid02oVTbfDH4BExkEU63fa5DEG91ZrtwbjWCg5VPbP4xswbMWSyoW3X28PyY39GDYRPsl",
         "note": "Giants Ridge Facebook: \"Opening Day at Giants Ridge Is Almost Here. The countdown is on and we are getting ready to kick off the season at Giants Ridge next Saturday, November 29th at 9AM!\""
+      }
+    },
+    "2026-27": {
+      "firstLift": {
+        "date": "2026-12-04",
+        "url": "https://www.instagram.com/giantsridge/",
+        "note": "David confirmed on 6 December 2026 that Giants Ridge has opened. The day is its posted planned opening, 4 December (Instagram, seen 20 November), not a same-day post. Correct this if it opened on another day."
       }
     }
   },
