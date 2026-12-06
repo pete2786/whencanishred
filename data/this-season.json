@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "through": "2026-12-05T09:00",
+  "through": "2026-12-05T18:00",
   "threshold": 28,
   "hills": {
     "wild-mountain": {
@@ -813,7 +813,7 @@
     },
     "giants-ridge": {
       "firstNight": "2026-10-29T23:00",
-      "hours": 309,
+      "hours": 310,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
@@ -1217,7 +1217,7 @@
     },
     "buena-vista": {
       "firstNight": "2026-11-05T22:00",
-      "hours": 266,
+      "hours": 267,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
