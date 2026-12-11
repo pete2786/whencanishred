@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "through": "2026-12-11T08:00",
+  "through": "2026-12-11T17:00",
   "threshold": 28,
   "hills": {
     "wild-mountain": {
@@ -754,7 +754,7 @@
     },
     "lutsen-mountains": {
       "firstNight": "2026-11-06T00:00",
-      "hours": 370,
+      "hours": 375,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
@@ -861,7 +861,7 @@
     },
     "giants-ridge": {
       "firstNight": "2026-10-29T23:00",
-      "hours": 391,
+      "hours": 395,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
@@ -968,7 +968,7 @@
     },
     "spirit-mountain": {
       "firstNight": "2026-11-06T00:00",
-      "hours": 319,
+      "hours": 323,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
@@ -1396,7 +1396,7 @@
     },
     "detroit-mountain": {
       "firstNight": "2026-11-12T18:00",
-      "hours": 311,
+      "hours": 312,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
@@ -1824,7 +1824,7 @@
     },
     "chester-bowl": {
       "firstNight": "2026-11-06T19:00",
-      "hours": 327,
+      "hours": 329,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
