@@ -335,6 +335,19 @@ if (live) {
   }
 }
 
+// No hill on record has opened on Christmas Day, so no projection lands on it:
+// a projected 25 December moves to the 26th. Thanksgiving is left alone; Giants
+// Ridge opened on it in 2022.
+const notChristmas = iso => (iso?.slice(5) === "12-25" ? addDays(iso, 1) : iso);
+if (live) {
+  for (const p of Object.values(out)) {
+    if (p.label === "open" || p.label === "target") continue;
+    p.date = notChristmas(p.date);
+    if (p.range) p.range = { lo: notChristmas(p.range.lo), hi: notChristmas(p.range.hi) };
+    if (p.range && p.range.hi < p.date) p.range.hi = p.date;
+  }
+}
+
 const ordered = Object.fromEntries(
   Object.entries(out).sort(([, a], [, b]) => a.date.localeCompare(b.date)),
 );
