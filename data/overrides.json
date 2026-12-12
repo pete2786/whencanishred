@@ -587,5 +587,32 @@
         "note": "Instagram, seen 28 November 2026, supplied by David, posted 27 November: \"Everyone else can join in tomorrow (11/28) and Sunday (11/29) from 10 AM - 5 PM!\" So the 27 November day for season pass holders went ahead, as posted on 20 November, and is the first lift. The homepage snow report on the morning of the 28th listed only the public days from the 28th."
       }
     }
+  },
+  "detroit-mountain": {
+    "2026-27": {
+      "firstLift": {
+        "date": "2026-12-12",
+        "url": "https://www.instagram.com/p/Dg2d9qDDMgT/",
+        "note": "Instagram, seen 12 December 2026, supplied by David: \"We're ready to welcome you back to Detroit Mountain! Join us TODAY from 10 AM - 4 PM for your first turns of the season.\" Limited terrain."
+      }
+    }
+  },
+  "steeplechase": {
+    "2026-27": {
+      "firstLift": {
+        "date": "2026-12-12",
+        "url": "https://www.instagram.com/p/Dgx4pBROB7D/",
+        "note": "Instagram, seen 12 December 2026, supplied by David: open 12 and 13 December, bunny hill tow rope only."
+      }
+    }
+  },
+  "buena-vista": {
+    "2026-27": {
+      "firstLift": {
+        "date": "2026-12-12",
+        "url": "https://www.instagram.com/p/DgwAd9XhGwK/",
+        "note": "Instagram, seen 12 December 2026, supplied by David: \"Come on out Saturday from 11-4 for skiing and snowboarding!\" Saturday read as 12 December. Closed Sunday 13 December to keep the snowmakers going."
+      }
+    }
   }
 }

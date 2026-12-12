@@ -2241,10 +2241,17 @@
     },
     "2026-27": {
       "firstLift": {
-        "date": null,
-        "precision": null,
-        "corroboration": "unknown",
-        "sources": []
+        "date": "2026-12-12",
+        "precision": "exact",
+        "corroboration": "single",
+        "note": "Instagram, seen 12 December 2026, supplied by David: \"Come on out Saturday from 11-4 for skiing and snowboarding!\" Saturday read as 12 December. Closed Sunday 13 December to keep the snowmakers going.",
+        "sources": [
+          {
+            "kind": "local",
+            "url": "https://www.instagram.com/p/DgwAd9XhGwK/",
+            "evidence": "Instagram, seen 12 December 2026, supplied by David: \"Come on out Saturday from 11-4 for skiing and snowboarding!\" Saturday read as 12 December. Closed Sunday 13 December to keep the snowmakers going."
+          }
+        ]
       },
       "fullOps": {
         "date": null,
@@ -2363,10 +2370,17 @@
     },
     "2026-27": {
       "firstLift": {
-        "date": null,
-        "precision": null,
-        "corroboration": "unknown",
-        "sources": []
+        "date": "2026-12-12",
+        "precision": "exact",
+        "corroboration": "single",
+        "note": "Instagram, seen 12 December 2026, supplied by David: \"We're ready to welcome you back to Detroit Mountain! Join us TODAY from 10 AM - 4 PM for your first turns of the season.\" Limited terrain.",
+        "sources": [
+          {
+            "kind": "local",
+            "url": "https://www.instagram.com/p/Dg2d9qDDMgT/",
+            "evidence": "Instagram, seen 12 December 2026, supplied by David: \"We're ready to welcome you back to Detroit Mountain! Join us TODAY from 10 AM - 4 PM for your first turns of the season.\" Limited terrain."
+          }
+        ]
       },
       "fullOps": {
         "date": null,
@@ -3064,10 +3078,17 @@
     },
     "2026-27": {
       "firstLift": {
-        "date": null,
-        "precision": null,
-        "corroboration": "unknown",
-        "sources": []
+        "date": "2026-12-12",
+        "precision": "exact",
+        "corroboration": "single",
+        "note": "Instagram, seen 12 December 2026, supplied by David: open 12 and 13 December, bunny hill tow rope only.",
+        "sources": [
+          {
+            "kind": "local",
+            "url": "https://www.instagram.com/p/Dgx4pBROB7D/",
+            "evidence": "Instagram, seen 12 December 2026, supplied by David: open 12 and 13 December, bunny hill tow rope only."
+          }
+        ]
       },
       "fullOps": {
         "date": null,

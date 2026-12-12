@@ -99,42 +99,34 @@
   },
   "buena-vista": {
     "date": "2026-12-12",
-    "label": "weather",
-    "usual": "2026-11-22",
-    "need": 120,
+    "label": "open",
     "range": {
       "lo": "2026-12-12",
-      "hi": "2026-12-23"
+      "hi": "2026-12-12"
     }
   },
   "detroit-mountain": {
     "date": "2026-12-12",
-    "label": "weather",
-    "usual": "2026-11-23",
-    "need": 120,
+    "label": "open",
     "range": {
       "lo": "2026-12-12",
-      "hi": "2026-12-23"
-    }
-  },
-  "mount-ski-gull": {
-    "date": "2026-12-12",
-    "label": "weather",
-    "usual": "2026-11-25",
-    "need": 120,
-    "range": {
-      "lo": "2026-12-12",
-      "hi": "2026-12-23"
+      "hi": "2026-12-12"
     }
   },
   "steeplechase": {
     "date": "2026-12-12",
-    "label": "weather",
-    "usual": "2026-12-01",
-    "need": 120,
+    "label": "open",
     "range": {
       "lo": "2026-12-12",
-      "hi": "2026-12-23"
+      "hi": "2026-12-12"
+    }
+  },
+  "mount-ski-gull": {
+    "date": "2026-12-13",
+    "label": "target",
+    "range": {
+      "lo": "2026-12-13",
+      "hi": "2026-12-13"
     }
   },
   "chester-bowl": {
