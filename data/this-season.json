@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "through": "2026-12-12T09:00",
+  "through": "2026-12-12T10:00",
   "threshold": 28,
   "hills": {
     "wild-mountain": {
@@ -1301,7 +1301,7 @@
     },
     "buena-vista": {
       "firstNight": "2026-11-05T22:00",
-      "hours": 333,
+      "hours": 334,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
@@ -1409,7 +1409,7 @@
     },
     "detroit-mountain": {
       "firstNight": "2026-11-12T18:00",
-      "hours": 313,
+      "hours": 314,
       "daily": {
         "2026-09-01": 0,
         "2026-09-02": 0,
