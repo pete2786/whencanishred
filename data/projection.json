@@ -111,22 +111,22 @@
       "hi": "2026-12-12"
     }
   },
-  "mount-kato": {
-    "date": "2026-12-13",
-    "label": "weather",
-    "usual": "2026-12-01",
-    "need": 120,
-    "range": {
-      "lo": "2026-12-13",
-      "hi": "2026-12-24"
-    }
-  },
   "mount-ski-gull": {
     "date": "2026-12-13",
     "label": "target",
     "range": {
       "lo": "2026-12-13",
       "hi": "2026-12-13"
+    }
+  },
+  "mount-kato": {
+    "date": "2026-12-14",
+    "label": "weather",
+    "usual": "2026-12-01",
+    "need": 120,
+    "range": {
+      "lo": "2026-12-14",
+      "hi": "2026-12-26"
     }
   },
   "chester-bowl": {
