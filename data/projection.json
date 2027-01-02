@@ -112,48 +112,48 @@
     }
   },
   "mount-ski-gull": {
-    "date": "2027-01-01",
-    "label": "target",
-    "range": {
-      "lo": "2027-01-01",
-      "hi": "2027-01-01"
-    }
-  },
-  "chester-bowl": {
-    "date": "2027-01-01",
-    "label": "target",
-    "range": {
-      "lo": "2027-01-01",
-      "hi": "2027-01-01"
-    }
-  },
-  "elm-creek": {
     "date": "2027-01-02",
-    "label": "weather",
-    "usual": "2026-12-16",
-    "need": 275,
+    "label": "target",
     "range": {
       "lo": "2027-01-02",
       "hi": "2027-01-02"
     }
   },
-  "mount-kato": {
+  "chester-bowl": {
     "date": "2027-01-02",
+    "label": "target",
+    "range": {
+      "lo": "2027-01-02",
+      "hi": "2027-01-02"
+    }
+  },
+  "elm-creek": {
+    "date": "2027-01-03",
+    "label": "weather",
+    "usual": "2026-12-16",
+    "need": 275,
+    "range": {
+      "lo": "2027-01-03",
+      "hi": "2027-01-03"
+    }
+  },
+  "mount-kato": {
+    "date": "2027-01-03",
     "label": "weather",
     "usual": "2026-12-01",
     "need": 120,
     "range": {
-      "lo": "2027-01-02",
-      "hi": "2027-01-13"
+      "lo": "2027-01-03",
+      "hi": "2027-01-14"
     }
   },
   "coffee-mill": {
-    "date": "2027-01-02",
+    "date": "2027-01-03",
     "label": "weather",
     "usual": "2026-12-13",
     "need": 251,
     "range": {
-      "lo": "2027-01-02",
+      "lo": "2027-01-03",
       "hi": "2027-01-14"
     }
   }
